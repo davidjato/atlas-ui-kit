@@ -1,0 +1,59 @@
+/* El botón interno sí está en la plantilla, esto funciona */
+.ui-button__native {
+  border: 1px solid transparent;
+  border-radius: var(--ui-radius-md, 8px);
+  padding: var(--ui-space-sm, 0.5rem) var(--ui-space-md, 0.75rem);
+  font: inherit;
+  cursor: pointer;
+  transition: transform .06s ease, opacity .2s ease;
+}
+
+/* El host SIEMPRE con :host */
+:host {
+  display: inline-flex;
+}
+
+/* Tamaños (host + descendiente) */
+:host(.ui-button--size-sm) .ui-button__native {
+  padding: var(--ui-space-xs, 0.25rem) var(--ui-space-sm, 0.5rem);
+}
+
+:host(.ui-button--size-lg) .ui-button__native {
+  padding: var(--ui-space-md, 0.75rem) var(--ui-space-lg, 1rem);
+}
+
+/* Variantes (host + descendiente) */
+:host(.ui-button--filled) .ui-button__native {
+  background: var(--ui-color-primary, #532CE0);
+  color: var(--ui-color-primaryContrast, #ffffff);
+}
+
+:host(.ui-button--filled) .ui-button__native:hover {
+  opacity: .92;
+}
+
+:host(.ui-button--outlined) .ui-button__native {
+  background: transparent;
+  border-color: var(--ui-color-primary, #532CE0);
+  color: var(--ui-color-primary, #532CE0);
+}
+
+:host(.ui-button--outlined) .ui-button__native:hover {
+  background: color-mix(in oklab, var(--ui-color-primary, #532CE0) 12%, transparent);
+}
+
+:host(.ui-button--text) .ui-button__native {
+  background: transparent;
+  border-color: transparent;
+  color: var(--ui-color-primary, #532CE0);
+}
+
+:host(.ui-button--text) .ui-button__native:hover {
+  text-decoration: underline;
+}
+
+/* Estado disabled */
+:host(.ui-button--disabled) .ui-button__native {
+  opacity: .5;
+  cursor: not-allowed;
+}

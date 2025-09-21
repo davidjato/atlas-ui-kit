@@ -1,0 +1,11 @@
+@function space($token) {
+    @return var(--ui-space-#{$token});
+}
+
+@function radius($token) {
+    @return var(--ui-radius-#{$token});
+}
+
+@function color($token) {
+    @return var(--ui-color-#{$token});
+}

@@ -1,0 +1,8 @@
+<main
+  style="min-height:100dvh; background:var(--ui-color-surface); color:var(--ui-color-text); display:grid; place-items:center;">
+  <section style="display:flex; gap:1rem; align-items:center;">
+    <ui-button variant="filled" (pressed)="onPress('filled')">Primary</ui-button>
+    <ui-button variant="outlined" size="lg" (pressed)="onPress('outlined')">Outlined</ui-button>
+    <ui-button variant="text" size="sm" (pressed)="onPress('text')">Text</ui-button>
+  </section>
+</main>
